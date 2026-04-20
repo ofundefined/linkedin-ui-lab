@@ -1,17 +1,16 @@
 {
   "id": "loader-color-sweep-vs-dot-pulse",
   "title": "Color Sweep Loader vs Dot Pulse Loader",
-  "status": "in_review",
   "problem": "Choose a loading indicator that feels modern without distracting users.",
   "options": [
     {
       "name": "Color Sweep",
-      "path": "components/web/loaders/color-sweep.tsx",
+      "path": "posts/loader-color-sweep-vs-dot-pulse/color-sweep.tsx",
       "summary": "Premium feel and brand expression, slightly heavier visual motion."
     },
     {
       "name": "Dot Pulse",
-      "path": "components/web/loaders/dot-pulse.tsx",
+      "path": "posts/loader-color-sweep-vs-dot-pulse/dot-pulse.tsx",
       "summary": "Minimal and lightweight, easier fit for dense enterprise UIs."
     }
   ],
@@ -20,12 +19,6 @@
     "gif": "assets/previews/loader-color-sweep-vs-dot-pulse/preview.gif",
     "cover": "assets/previews/loader-color-sweep-vs-dot-pulse/cover.png"
   },
-  "linkedinDraft": {
-    "hook": "Which loader feels more premium in production UI?",
-    "body": "A: Color sweep adds personality but may be too strong in data-heavy screens. B: Dot pulse is calmer and often better for dashboards. I use A for marketing surfaces and B for product-heavy views.",
-    "cta": "Which one would you ship and why?"
-  },
   "verdict": "Dot pulse wins by default for app surfaces; color sweep wins on branded moments.",
-  "createdAt": "2026-04-20T00:00:00Z",
-  "approvedBy": null
+  "createdAt": "2026-04-20T00:00:00Z"
 }
