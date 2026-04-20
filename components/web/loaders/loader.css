@@ -1,0 +1,61 @@
+.loader-frame {
+  width: 220px;
+  height: 20px;
+  border-radius: 10px;
+  background: #e6ebf1;
+  overflow: hidden;
+  position: relative;
+}
+
+.loader-sweep {
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(90deg, #d6dde7, #6dd5ed, #90f7ec, #d6dde7);
+  background-size: 200% 100%;
+  animation: sweep 1.2s linear infinite;
+}
+
+.loader-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.loader-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #5a6b7b;
+  animation: pulse 0.9s ease-in-out infinite;
+}
+
+.loader-dots span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.loader-dots span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes sweep {
+  from {
+    transform: translateX(-35%);
+  }
+  to {
+    transform: translateX(180%);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  80%,
+  100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
